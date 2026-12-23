@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf8'?>
+<resources>
+  <color name="accent_clear">#c62828</color>
+  <color name="accent_equals">#2e7d32</color>
+  <color name="accent_operator">#e65100</color>
+  <color name="background">#f5f7fa</color>
+  <color name="primary">#1976d2</color>
+  <color name="secondary">#00796b</color>
+  <color name="surface">#ffffff</color>
+  <color name="text_primary">#212121</color>
+  <color name="text_secondary">#757575</color>
+  <string name="app_name">Quick Tools</string>
+  <string name="btn_open_browser">Open Website</string>
+  <string name="lab_subtitle">Lab Exp 1: Calculator &amp; Browser</string>
+  <string name="url_hint">Enter website URL (e.g. google.com)</string>
+</resources>
