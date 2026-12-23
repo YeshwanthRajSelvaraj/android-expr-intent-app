@@ -11,6 +11,6 @@
   <color name="text_secondary">#757575</color>
   <string name="app_name">Quick Tools</string>
   <string name="btn_open_browser">Open Website</string>
-  <string name="lab_subtitle">Lab Exp 1: Calculator &amp; Browser</string>
+  <string name="lab_subtitle">Expression Evaluator &amp; Intent Launcher</string>
   <string name="url_hint">Enter website URL (e.g. google.com)</string>
 </resources>
