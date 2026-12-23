@@ -2,7 +2,7 @@
 
 Evaluate a short expression and hand a web address to the browser without embedding a web engine.
 
-[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/android-expr-intent-launcher/releases/tag/lab-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
+[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/android-expr-intent-app/releases/tag/lab-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
 
 ## End-to-End Architecture
 
@@ -60,8 +60,8 @@ Use **JDK 21**, Android Studio, and an Android SDK with the target platform inst
 | `app` | `com.lab.quicktools` | 24 | 36.1 | [Java](app/src/main/java) |
 
 ```sh
-git clone https://github.com/YeshwanthRajSelvaraj/android-expr-intent-launcher.git
-cd android-expr-intent-launcher
+git clone https://github.com/YeshwanthRajSelvaraj/android-expr-intent-app.git
+cd android-expr-intent-app
 ./gradlew assembleDebug testDebugUnitTest
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
