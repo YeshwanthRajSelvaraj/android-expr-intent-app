@@ -83,3 +83,7 @@ Tap 7 + 5 = and expect 12. Try division by zero and check for an error. Enter ex
 Reconstructed from the standalone Android APK using its bytecode and layout resources, with Gradle build files and manifests recreated cleanly.
 
 Debug builds are provided for local testing and verification.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
